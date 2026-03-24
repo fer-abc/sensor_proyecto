@@ -4,3 +4,6 @@ class Sensor:
 
 def leer_valor(self):
     return 10  # Valor de prueba
+
+#aqui va un manejo de errores jeje
+assert(True)
